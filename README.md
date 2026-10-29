@@ -1,6 +1,6 @@
 # HABAI182
 
-做一些可爱、轻巧的桌面小工具，也整理制作和自动化方法。
+做一些可爱、轻巧的桌面小工具，也做手机本地文档工具，整理制作和自动化方法。
 
 [B站主页](https://space.bilibili.com/1605091088) · [桌宠演示视频](https://www.bilibili.com/video/BV1Pipf6AEQF/)
 
@@ -8,6 +8,7 @@
 
 | 项目 | 做什么 | 当前边界 / 入口 |
 | --- | --- | --- |
+| [PaperForge](https://github.com/HABAI182/paperforge-android) | Android扫描、OCR、PDF阅读与格式转换工作台，Office与特殊格式引擎在手机运行 | 个人非营利 · 公开源码 · Android 8.0+ / ARM64 · [完整APK](https://github.com/HABAI182/paperforge-android/releases/download/v1.0.1/PaperForge-1.0.1-full-arm64-v8a.apk) · [版本与使用](https://github.com/HABAI182/paperforge-android/releases/tag/v1.0.1) |
 | [秧秧玄翎](https://github.com/HABAI182/yangyang-xuanling-companion) | 秧秧与玄翎雀 Live2D 桌面伴侣，键鼠互动、视线跟随、16种情绪与3段小动作 | 表情完整版免费公开；Windows x64 · [直接下载EXE](https://github.com/HABAI182/yangyang-xuanling-companion/releases/download/v0.3.6/YangyangXuanling-0.3.6-full-win-x64-portable.exe) · [ZIP / 安装包](https://github.com/HABAI182/yangyang-xuanling-companion/releases/tag/v0.3.6) |
 | [离火长明](https://github.com/HABAI182/changli-companion) | Q版长离 Live2D 桌面伴侣，键鼠反馈、表情与小凤凰互动 | 免费公测；Windows 与 macOS 分别维护 · [下载](https://github.com/HABAI182/changli-companion/releases) |
 | [Live2D Desktop Pet Skill](https://github.com/HABAI182/live2d-desktop-pet-skill) | 从底稿、局部修图到 Cubism、输入与原生发行的工作流 | 制作方法与辅助脚本；单图不等于已绑定模型 · [素材边界](https://github.com/HABAI182/live2d-desktop-pet-skill/blob/main/skills/live2d-desktop-pet/assets/ASSET-NOTICE.md) |
