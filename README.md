@@ -1,26 +1,27 @@
 # HABAI182
 
-做一些可爱、轻巧的桌面小工具，也做手机本地文档工具，整理制作和自动化方法。
+我做 Live2D 桌宠，也做在手机上就能用的文档工具。[B 站主页](https://space.bilibili.com/1605091088) · [桌宠演示](https://www.bilibili.com/video/BV1Pipf6AEQF/)
 
-[B站主页](https://space.bilibili.com/1605091088) · [桌宠演示视频](https://www.bilibili.com/video/BV1Pipf6AEQF/)
+## 桌宠
 
-## 作品与工具
+**[「启真」](https://github.com/HABAI182/qizhen-companion)** · 名字取自紫金港的启真湖。她会跟着你敲键盘、动鼠标，摸摸头还会弹一下。[Windows 版](https://github.com/HABAI182/qizhen-companion/releases/latest)
 
-| 项目 | 做什么 | 当前边界 / 入口 |
-| --- | --- | --- |
-| [PaperForge](https://github.com/HABAI182/paperforge-android) | Android扫描、OCR、PDF阅读与格式转换工作台，Office与特殊格式引擎在手机运行 | 个人非营利 · 公开源码 · Android 8.0+ / ARM64 · [完整APK](https://github.com/HABAI182/paperforge-android/releases/download/v1.0.1/PaperForge-1.0.1-full-arm64-v8a.apk) · [版本与使用](https://github.com/HABAI182/paperforge-android/releases/tag/v1.0.1) |
-| [秧秧玄翎](https://github.com/HABAI182/yangyang-xuanling-companion) | 秧秧与玄翎雀 Live2D 桌面伴侣，键鼠互动、视线跟随、16种情绪与3段小动作 | 表情完整版免费公开；Windows x64 · [直接下载EXE](https://github.com/HABAI182/yangyang-xuanling-companion/releases/download/v0.3.6/YangyangXuanling-0.3.6-full-win-x64-portable.exe) · [ZIP / 安装包](https://github.com/HABAI182/yangyang-xuanling-companion/releases/tag/v0.3.6) |
-| [离火长明](https://github.com/HABAI182/changli-companion) | Q版长离 Live2D 桌面伴侣，键鼠反馈、表情与小凤凰互动 | 免费公测；Windows 与 macOS 分别维护 · [下载](https://github.com/HABAI182/changli-companion/releases) |
-| [Live2D Desktop Pet Skill](https://github.com/HABAI182/live2d-desktop-pet-skill) | 从底稿、局部修图到 Cubism、输入与原生发行的工作流 | 制作方法与辅助脚本；单图不等于已绑定模型 · [素材边界](https://github.com/HABAI182/live2d-desktop-pet-skill/blob/main/skills/live2d-desktop-pet/assets/ASSET-NOTICE.md) |
-| [Live2D Automation](https://github.com/HABAI182/live2d-automation-skill) | Cubism CLI / MCP，检查、事务编辑与验证 | Windows 版本受限 pilot；Alpha2 到期后禁写 · [兼容范围](https://github.com/HABAI182/live2d-automation-skill/blob/main/docs/compatibility.md) |
-| [Minecraft Native Taskmgr](https://github.com/HABAI182/minecraft-native-taskmgr) | 在本机任务管理器原生热力图显示 Minecraft 帧 | Windows x64 实验项目；系统版本有限验收 · [兼容性](https://github.com/HABAI182/minecraft-native-taskmgr/blob/main/COMPATIBILITY-0.2.0.md) |
+[<img src="https://raw.githubusercontent.com/HABAI182/qizhen-companion/main/art/desktop-preview.png" width="560" alt="「启真」睁眼与闭眼表情预览">](https://github.com/HABAI182/qizhen-companion)
 
-秧秧的程序源码与可编辑源稿均已公开：[源码](https://github.com/HABAI182/yangyang-xuanling-companion) · [PSD / CMO3 源稿](https://github.com/HABAI182/yangyang-xuanling-companion/tree/main/art/source) · [使用与许可](https://github.com/HABAI182/yangyang-xuanling-companion/blob/main/LICENSE.txt)。成品运行无需下载工程文件。
+- **[秧秧玄翎](https://github.com/HABAI182/yangyang-xuanling-companion)** · 秧秧和玄翎雀，支持键鼠互动、视线跟随和表情。[Windows 完整版](https://github.com/HABAI182/yangyang-xuanling-companion/releases/tag/v0.3.6) · [PSD / CMO3](https://github.com/HABAI182/yangyang-xuanling-companion/tree/main/art/source)
+- **[离火长明](https://github.com/HABAI182/changli-companion)** · Q 版长离和她的小凤凰。[Windows 与 macOS 版本](https://github.com/HABAI182/changli-companion/releases)
 
-构建/单测、模型渲染和目标系统实机验收分别记录；详细状态以各项目证据为准。角色与参考素材不随原创代码的 MIT 许可获得额外授权，下载前请查看[许可范围](https://github.com/HABAI182/changli-companion/blob/main/LICENSE-SCOPE.md)与[安全说明](https://github.com/HABAI182/changli-companion/blob/main/SECURITY.md)。
+这些桌宠都是个人同人作品。素材许可和系统要求见各项目说明。
 
-## 支持开发
+## 其他项目
 
-如果这个小伙伴给你的桌面带来了一点快乐，欢迎自愿支持后续开发。桌宠的免费使用不会因是否赞助而受到限制。
+- **[PaperForge](https://github.com/HABAI182/paperforge-android)** · Android 扫描、离线 OCR、PDF 阅读批注和格式转换，在手机上处理文档。[最新版 APK](https://github.com/HABAI182/paperforge-android/releases/latest)
+- **[AI Girls Atlas](https://github.com/HABAI182/ai-girls-atlas)** · 整理 AI 拟人角色、作者版本、视频案例和素材来源。
+- **[Minecraft Native Taskmgr](https://github.com/HABAI182/minecraft-native-taskmgr)** · 把 Minecraft 画面送进 Windows 任务管理器的 CPU 热力图。[兼容性](https://github.com/HABAI182/minecraft-native-taskmgr/blob/main/COMPATIBILITY-0.2.0.md)
 
-[微信 / 支付宝赞助](https://github.com/HABAI182/changli-companion/blob/main/docs/sponsor/README.md)
+## 制作和自动化
+
+- **[Live2D Desktop Pet Skill](https://github.com/HABAI182/live2d-desktop-pet-skill)** · 从分层、Cubism 绑定到键鼠互动、发行和宣传片的制作流程。[下载 Skill](https://github.com/HABAI182/live2d-desktop-pet-skill/releases/latest)
+- **[Live2D Automation](https://github.com/HABAI182/live2d-automation-skill)** · 用 CLI / MCP 检查和验证已有 Cubism 模型。原生写入适配过期，详见[兼容说明](https://github.com/HABAI182/live2d-automation-skill/blob/main/docs/compatibility.md)。
+
+[自愿支持开发](https://github.com/HABAI182/changli-companion/blob/main/docs/sponsor/README.md)
