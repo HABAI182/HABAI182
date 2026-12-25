@@ -1,6 +1,13 @@
-# HABAI182
+# Bailian He (HABAI182)
 
-做在手机上本地运行的文档工具、Live2D 桌面伴侣，也整理 AI 娘资料库与制作流程。[B 站主页](https://space.bilibili.com/1605091088) · [桌宠演示](https://www.bilibili.com/video/BV1Pipf6AEQF/)
+浙江大学（Zhejiang University）· 形式化数学（Lean 4 / Mathlib4）、本地优先文档工具、Live2D 桌面伴侣与开源资料库。
+
+[ORCID](https://orcid.org/0009-0001-2804-6161) · [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A0009-0001-2804-6161) · `hebailian@zju.edu.cn` · [B 站主页](https://space.bilibili.com/1605091088) · [桌宠演示](https://www.bilibili.com/video/BV1Pipf6AEQF/)
+
+## 形式化数学（Lean 4 / Mathlib4）
+
+- **[fejes-toth-r3](https://github.com/HABAI182/fejes-toth-r3)** · L. Fejes Tóth 1959 年 $\mathbb{R}^3$ 直线角和问题的 Lean 4 完整形式化：证明一切 Borel 概率测度的积分上界 $\pi/3$、全部 $3 \mid M$ 与全部充分大 $M \ge M_0$ 的离散上界、极值测度完整分类，以及 $d \ge 4$ 三点 PSD 核的无条件严格缺口 No-Go 定理（173 模块、5,634 常量、170/170 `leanchecker` 复核、零 `sorry` / 零 `native_decide`）。[Zenodo 预印本（DOI: 10.5281/zenodo.25618888）](https://doi.org/10.5281/zenodo.25618888) · [v1.0.0 Release & PDF](https://github.com/HABAI182/fejes-toth-r3/releases/tag/v1.0.0)
+- **[lean4-combinatorics](https://github.com/HABAI182/lean4-combinatorics)** · 旋转竞赛图（Carousel Tournaments $T_n$）循环哈密顿圈分解的完整奇数阶分类及其 Lean 4（v4.36.0 / Mathlib4）内核验证与配套论文。[Zenodo 存档（DOI: 10.5281/zenodo.25312700）](https://doi.org/10.5281/zenodo.25312700)
 
 ## 工具与资料库
 
