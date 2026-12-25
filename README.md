@@ -7,6 +7,7 @@
 ## 形式化数学（Lean 4 / Mathlib4）
 
 - **[fejes-toth-r3](https://github.com/HABAI182/fejes-toth-r3)** · L. Fejes Tóth 1959 年 $\mathbb{R}^3$ 直线角和问题的 Lean 4 完整形式化：证明一切 Borel 概率测度的积分上界 $\pi/3$、全部 $3 \mid M$ 与全部充分大 $M \ge M_0$ 的离散上界、极值测度完整分类，以及 $d \ge 4$ 三点 PSD 核的无条件严格缺口 No-Go 定理（173 模块、5,634 常量、170/170 `leanchecker` 复核、零 `sorry` / 零 `native_decide`）。[Zenodo 预印本（DOI: 10.5281/zenodo.25618888）](https://doi.org/10.5281/zenodo.25618888) · [v1.0.0 Release & PDF](https://github.com/HABAI182/fejes-toth-r3/releases/tag/v1.0.0)
+- **[recht-re-m4](https://github.com/HABAI182/recht-re-m4)** · 《Exact thresholds in the Recht–Ré noncommutative arithmetic–geometric mean inequality for products of at most eight matrices, and failure of the symmetrized inequality》的 Lean 4 完整形式化：确定第一不等式 $m \le 8$ 的全部精确阈值（$n \ge 4, 6, 8, 11, 14$ 与上界 $n \ge 4, 5, 7, 9, 11$）及对称化不等式在 $k = 2$（$n \le 38$ 充要）、一切 $k \ge 61$ 与渐近一切 $k \ge 2$ 的完整刻画（919 文件、8,280 jobs、零 `sorry` / 零 `native_decide`）。[Zenodo 预印本（DOI: 10.5281/zenodo.25621995）](https://doi.org/10.5281/zenodo.25621995) · [v1.0.0 Release & PDF](https://github.com/HABAI182/recht-re-m4/releases/tag/v1.0.0)
 - **[lean4-combinatorics](https://github.com/HABAI182/lean4-combinatorics)** · 旋转竞赛图（Carousel Tournaments $T_n$）循环哈密顿圈分解的完整奇数阶分类及其 Lean 4（v4.36.0 / Mathlib4）内核验证与配套论文。[Zenodo 存档（DOI: 10.5281/zenodo.25312700）](https://doi.org/10.5281/zenodo.25312700)
 
 ## 工具与资料库
