@@ -1,6 +1,6 @@
-﻿# Bailian He（何百炼）· HABAI182
+﻿# 何百炼 (Bailian He) · hebailian · HABAI182
 
-浙江大学（Zhejiang University）· 形式化数学（Lean 4 / Mathlib4）、本地优先文档工具、Live2D 桌面伴侣与开源资料库。
+**何百炼 (Bailian He)** · **hebailian** · 浙江大学（Zhejiang University）· 形式化数学（Lean 4 / Mathlib4）、本地优先文档工具、Live2D 桌面伴侣与开源资料库。
 
 [ORCID](https://orcid.org/0009-0001-2804-6161) · [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A0009-0001-2804-6161) · [hebailian@zju.edu.cn](mailto:hebailian@zju.edu.cn) · [B 站主页](https://space.bilibili.com/1605091088) · [桌宠演示](https://www.bilibili.com/video/BV1Pipf6AEQF/)
 
